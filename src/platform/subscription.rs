@@ -298,7 +298,7 @@ impl Stream {
         }
 
         #[allow(clippy::cast_possible_truncation)]
-        let seq = (packed >> 32) as u64;
+        let seq = packed >> 32;
         let data_len = packed as u32;
 
         if seq <= self.last_seq.get() {
